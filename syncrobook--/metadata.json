@@ -1,0 +1,7 @@
+{
+  "name": "SyncroBook",
+  "description": "Smart booking and scheduling system",
+  "version": "1.0.0",
+  "author": "Your Name",
+  "tech": ["React", "TypeScript", "Framer Motion", "Vite"]
+}
